@@ -86,3 +86,19 @@ transliterated to ASCII, only a-z forms of at most 11 letters, lowercase, sorted
 deduplicated. `FONTE=. OUT=parole.txt bash make_dictionary.sh` regenerates it
 byte for byte. Bubblish itself is a separate program that reads the list as data
 and is not covered by the GPL.
+
+## Altre lingue / Other languages / Otros idiomas
+
+Dal 19 dicembre 2026 il gioco e' anche in inglese e spagnolo. I sorgenti dei loro
+elenchi stanno nelle sottocartelle, ognuna con i file di partenza, lo script che
+produce l'elenco e l'elenco stesso (che il pacchetto verifica rigenerandolo identico):
+
+- `en/` — `parole_en.txt` from SCOWL 2026.02.25 by Kevin Atkinson (permissive licence,
+  see `README_en_US-large.txt`); `python3 make_dizionario_lingua.py en`.
+- `es/` — `parole_es.txt` de los diccionarios RLA-ES (Santiago Bosio y colaboradores),
+  licencia elegida: GNU GPL 3 o posterior; `python3 make_dizionario_lingua.py es`.
+
+Lo script cerca i file di partenza nella cartella indicata da `FONTE` (per esempio
+`FONTE=. OUT=out python3 make_dizionario_lingua.py es`) e ha bisogno di `unmunch`
+(pacchetto hunspell-tools).
+
