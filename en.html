@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Bubblish</title>
+<!--
+  Self-contained page: no external stylesheet, no remote fonts, no scripts.
+  It works as it is on GitHub Pages without a Jekyll theme, and — no small
+  matter for a privacy policy — it sends no request to third parties while it
+  is being read.
+  The source of truth is docs/privacy_en.md (the English translation of
+  docs/privacy.md): if one changes, the other must change too.
+-->
+<style>
+  :root {
+    --sfondo: #ffffff; --testo: #1c2430; --tenue: #5b6675;
+    --bordo: #dfe4ea; --accento: #0f6fb5; --pannello: #f4f7fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --sfondo: #12171f; --testo: #e6ebf2; --tenue: #9aa6b5;
+      --bordo: #2a3340; --accento: #6cb8ee; --pannello: #1a212b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2.2rem 1.2rem 4rem;
+    background: var(--sfondo); color: var(--testo);
+    font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  h1 { font-size: 1.85rem; line-height: 1.2; margin: 0 0 .3rem; }
+  h2 { font-size: 1.25rem; margin: 2.4rem 0 .6rem; }
+  .meta { color: var(--tenue); font-size: .92rem; margin: 0 0 2rem; }
+  .meta a { color: var(--accento); }
+  .sunto {
+    background: var(--pannello); border: 1px solid var(--bordo);
+    border-left: 4px solid var(--accento);
+    border-radius: 8px; padding: 1rem 1.2rem; margin: 1.6rem 0 2rem;
+  }
+  .sunto p:first-child { margin-top: 0; font-weight: 600; }
+  .sunto p:last-child { margin-bottom: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { text-align: left; padding: .55rem .7rem; border: 1px solid var(--bordo); vertical-align: top; }
+  th { background: var(--pannello); }
+  code { background: var(--pannello); padding: .1rem .35rem; border-radius: 4px; font-size: .9em; }
+  footer { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--bordo);
+           color: var(--tenue); font-size: .9rem; }
+  a { color: var(--accento); }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Privacy Policy</h1>
+<p class="meta">
+  Application <strong>Bubblish</strong> (<code>com.airone.bubblish</code>) ·
+  Data controller: Airone Games (Davide Martinelli) ·
+  <a href="mailto:airone23games@gmail.com">airone23games@gmail.com</a><br>
+  Last updated: 19 December 2026 ·
+  <a href="termini.html" hreflang="it">Terms of Service (in Italian)</a> ·
+  <a href="index.html" hreflang="it" lang="it">Italiano</a> ·
+  <a href="es.html" hreflang="es" lang="es">Español</a>
+</p>
+
+<div class="sunto">
+  <p><strong>The developer of Bubblish does not collect, transmit or share any personal data through the game.</strong> (An email that the player chooses to write to us arrives like any other message: see “Features that leave the application”.) The two Google libraries the game uses — Google Play Billing for purchases and Google Mobile Ads (AdMob) for rewarded videos — process the data described below under Google's privacy policies, not the developer's.</p>
+  <p>The game runs on the device. Since 20 September 2026 it sells gem packs through <strong>Google Play in-app purchases</strong> (Google Play Billing): the only network traffic the game generates for this is that of the Google library used for a purchase, and the game never sees any payment data — it receives from Google Play only the confirmation of the purchase, which it keeps on the device so as not to credit it twice. No purchase is required: levels, stars and regions are all cleared by playing; gems only buy optional boosters and the end-of-round extension, and they can also be earned without spending (goals, Daily Challenge, region chests).</p>
+  <p>Since the same update the game can also show <strong>rewarded video ads</strong>, through <strong>Google AdMob</strong> — only when the player explicitly asks for it (never banners, never interruptions): see “Ads” below. Where the law requires it, consent is asked for before any ad is shown.</p>
+  <p>Since 24 October 2026 the game can also send <strong>reminders</strong> (local notifications) for the Daily Challenge — only if the player turns them on, and without any server: the phone itself schedules them. See “Reminders” below.</p>
+  <p>Apart from these two cases, the game does not use any behavioural analytics tools and does not communicate with any server of the developer — which does not exist.</p>
+</div>
+
+<h2>Android permissions</h2>
+<p>The package declares <strong>eleven permissions</strong> (measured on the package with <code>aapt2 dump permissions</code>):</p>
+<table>
+  <tr><th>Permission</th><th>Requested by</th><th>What it is for</th></tr>
+  <tr>
+    <td><code>VIBRATE</code></td>
+    <td>the game</td>
+    <td>the brief haptic feedback for some game events (word completed, penalty, new record); it is turned off with the audio switch in the options</td>
+  </tr>
+  <tr>
+    <td><code>com.android.vending.BILLING</code></td>
+    <td>Google Play Billing</td>
+    <td>selling the shop's gem packs</td>
+  </tr>
+  <tr>
+    <td><code>INTERNET</code></td>
+    <td>Google Play Billing and Google Mobile Ads (AdMob)</td>
+    <td>talking to Google's servers during a purchase or to load a video ad</td>
+  </tr>
+  <tr>
+    <td><code>ACCESS_NETWORK_STATE</code></td>
+    <td>Google Play Billing and Google Mobile Ads (AdMob)</td>
+    <td>checking the connection before a purchase or a video ad</td>
+  </tr>
+  <tr>
+    <td><code>AD_ID</code> (<code>android.permission.AD_ID</code>)</td>
+    <td>Google Mobile Ads (AdMob)</td>
+    <td>reading the device's advertising ID, which Google uses to select and measure ads — see “Ads” below</td>
+  </tr>
+  <tr>
+    <td><code>com.google.android.gms.permission.AD_ID</code></td>
+    <td>Google Mobile Ads (AdMob)</td>
+    <td>same function as the previous row: the Google library declares it twice for compatibility between different versions of Android</td>
+  </tr>
+  <tr>
+    <td><code>READ_BASIC_PHONE_STATE</code></td>
+    <td>Google Mobile Ads (AdMob)</td>
+    <td>internal use by Google's SDK for ads to work; it does not give the game access to the phone number, the IMEI or calls</td>
+  </tr>
+  <tr>
+    <td><code>WAKE_LOCK</code></td>
+    <td>Google Mobile Ads (AdMob) and the reminders</td>
+    <td>keeps the screen on while a video ad is loading, so that it is not interrupted if the device goes to sleep; and lets a scheduled reminder appear even when the phone is on standby</td>
+  </tr>
+  <tr>
+    <td><code>FOREGROUND_SERVICE</code></td>
+    <td>Google Mobile Ads (AdMob)</td>
+    <td>lets the SDK finish loading an ad even if the app briefly goes into the background</td>
+  </tr>
+  <tr>
+    <td><code>POST_NOTIFICATIONS</code></td>
+    <td>the game (reminders)</td>
+    <td>showing the Daily Challenge reminders. From Android 13 the phone asks the player for it, and the game has it asked <strong>only</strong> after the player has chosen to turn reminders on; if the player refuses, reminders stay off</td>
+  </tr>
+  <tr>
+    <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+    <td>the game (reminders)</td>
+    <td>rescheduling reminders already planned after the phone restarts, which would otherwise erase them</td>
+  </tr>
+</table>
+<p>None of these permissions gives the game access to contacts, location, photos, microphone or messages. The only identifying data the package can read is the <strong>device's advertising ID</strong>, used by Google's SDK for video ads — never by a server of the developer, which does not exist. The game has no server of its own and makes no network requests of its own: all traffic is that of the two Google libraries (Billing and Mobile Ads), and only while a purchase or an ad is in progress.</p>
+
+<h2>What is saved, and where</h2>
+<p>The game writes five save files in its own private area on the device (plus the sharing image, see “Features that leave the application”):</p>
+<table>
+  <tr><th>File</th><th>Contents</th></tr>
+  <tr>
+    <td><code>progress.cfg</code></td>
+    <td>unlocked levels, best scores, stars, level goals, Daily Challenge results,
+        audio, language and reminder settings; <strong>only with reminders on</strong>,
+        also the time of day at which the game was used in the last seven days and when
+        the scheduled reminders fall (used so as not to send them when the player usually
+        plays, and never more than one a day)</td>
+  </tr>
+  <tr>
+    <td><code>achievements.cfg</code></td>
+    <td>progress of the career goals</td>
+  </tr>
+  <tr>
+    <td><code>statistiche.cfg</code></td>
+    <td>personal career records (longest word, highest-scoring word, points and
+        words in a round, longest chain)</td>
+  </tr>
+  <tr>
+    <td><code>aiuti.cfg</code></td>
+    <td>gem balance, boosters chosen during play, and the purchase log
+        (order ID and purchase token received from Google Play, used only so as
+        not to credit the same purchase twice)</td>
+  </tr>
+  <tr>
+    <td><code>stile.cfg</code></td>
+    <td>the cosmetics owned and those equipped (trail, bubble look, pop, sound,
+        weather)</td>
+  </tr>
+</table>
+<p>Next to each one the game keeps a <strong>backup copy</strong> of the same
+content (<code>.bak</code>, the previous save) and, only for the moment of a write, a
+temporary file (<code>.tmp</code>): they serve to avoid losing progress if the phone
+switches off while the game is saving. If a file turned out to be unreadable, the game
+starts again from the copy and keeps the damaged one (<code>.rotto</code>) without
+deleting it. They are the same data, not additional data.</p>
+<p>They are <strong>game data</strong>, not personal data: they contain no name, address,
+location, contacts, advertising IDs or any other data that would make it possible to
+identify a person. The order ID and the purchase token are tied to the purchase, not to
+whoever made it, and identify no one. They stay in the application's private area, where
+no other app can read them, and are <strong>deleted together with the
+application</strong> when it is uninstalled.</p>
+<p>The Google Mobile Ads SDK keeps its own technical cache for ads (downloaded videos,
+consent status), separate from the files above: the game does not access it or read it.
+Likewise, with reminders on, the component that schedules them keeps the pending
+reminders (text and time) in the app's private preferences, so that it can reschedule
+them after a restart.</p>
+
+<h2>Reminders</h2>
+<p>The game can remind the player of the <strong>Daily Challenge</strong> with a
+notification on the phone. They are <strong>off until the player turns them on</strong>:
+the game asks only once, at the end of the first completed Daily Challenge, and the
+switch stays in the options panel (“Challenge reminders”). They are turned off from there
+or from the Android settings.</p>
+<ul>
+  <li>They are <strong>local notifications</strong>: the phone itself schedules them. No
+  server sends them, no push notification service is involved, and nothing leaves the
+  device to make them work;</li>
+  <li>They reach <strong>only those who do not come back</strong>: they are rescheduled
+  every time the game is opened or closed, and fall after the time at which the player
+  usually plays, between 10:00 and 22:00. At most <strong>one a day</strong>, and those
+  who stop playing receive four in total, ever more spaced out (after 1, 3, 7 and 14
+  days), then nothing more. The only exception is the day on which the challenge streak
+  would end at midnight without having been played: a single notice, in the evening;</li>
+  <li>They state game facts: the Daily Challenge day streak when it is really at risk,
+  how many stars a region is missing, how many gems the next box of the calendar is
+  worth.</li>
+</ul>
+
+<h2>In-app purchases</h2>
+<p>The shop sells gem packs (the in-game currency) through <strong>Google Play in-app
+purchases</strong>. It appears only on devices where Google Play is available; where it
+is not, the shop button does not appear.</p>
+<ul>
+  <li><strong>Who handles the payment</strong>: Google Play, under its own privacy
+  policy. The Google account and the payment method remain between the player and
+  Google — the game never sees them and does not ask for them;</li>
+  <li><strong>What the game receives</strong>: only the confirmation of the purchase
+  (order ID and purchase token, see the table above), to credit the gems only once;</li>
+  <li><strong>No purchase is required</strong>: the game can be finished, all regions
+  unlocked and all stars earned by playing alone. Gems buy optional boosters during play
+  and the "+10 s" extension at the end of a round, and they can also be earned for free
+  by completing goals, playing the Daily Challenge or reaching 100% of a region's
+  stars;</li>
+  <li>The packs on sale are <strong>consumable</strong>: each purchase stands on its own,
+  none gives permanent rights and none is a subscription.</li>
+</ul>
+
+<h2>Ads</h2>
+<p>Since 20 September 2026 the game can show <strong>rewarded video ads</strong>,
+through <strong>Google AdMob</strong> (Google Mobile Ads SDK). There are no banners or
+full-screen ads, and a video never appears on its own: it starts <strong>only if the
+player asks for it</strong>, in two places only:</p>
+<ul>
+  <li>at the end of a level, when close to a star, the <strong>"+10 s &middot; watch a
+  video"</strong> button resumes the round for ten seconds after the video has been
+  watched (the alternative remains paying 30 gems);</li>
+  <li>in the "Pick a booster" panel, a <strong>"Watch a video &middot; +12"</strong> row
+  gives 12 gems, once a day.</li>
+</ul>
+<p>The game remains fully playable without ever watching a video: they are always an
+alternative to something that can also be done or earned by playing.</p>
+<p><strong>Advertising ID.</strong> To select and measure ads, the Google Mobile Ads SDK
+uses the <strong>device's advertising ID</strong> (Android's AD_ID, see the permissions
+table). The game does not receive this ID and does not save it: it remains between the
+device and Google, which processes it under its own privacy policy
+(<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>)
+and AdMob's page dedicated to ads
+(<a href="https://support.google.com/admob/answer/6128543">support.google.com/admob/answer/6128543</a>).</p>
+<p><strong>Consent.</strong> In the <strong>European Economic Area and the United
+Kingdom</strong>, on first launch Google's consent form appears (<strong>UMP — User
+Messaging Platform</strong>), with three choices: consent, manage options or refuse
+consent. <strong>Until a choice has been made, no ad is shown.</strong> Those who refuse
+consent can still watch rewarded videos, but Google shows only ads not based on interests
+(limited ads), or none. In any case the game remains fully playable: when no video is
+available, the video buttons simply do not appear. The choice can be reviewed at any time
+from the gear panel on the home screen, under <strong>"Ad privacy"</strong> (visible only
+where consent is required).</p>
+<p><strong>What the game receives from an ad</strong>: only the information that the
+video was watched to the end, which is what is needed to unlock the reward. No other
+personal data passes from Google's SDK to the game, and the game has no server of its
+own to send anything to.</p>
+
+<h2>Android Auto Backup</h2>
+<p>The application leaves <strong>Android Auto Backup</strong> enabled. If backup is
+enabled in the phone's settings, the files listed above with their copies (and the
+pending reminders) are copied to <strong>the player's own</strong> Google Drive space, so
+that when changing phone or reinstalling the game, progress (gems included) is not
+lost.</p>
+<p>That backup is managed entirely by Google and the operating system:
+<strong>the developer has no access to it</strong>, does not receive a copy of it and is
+not notified of it. It can be turned off from the Android settings (System → Backup) or
+from the settings of one's Google account.</p>
+
+<h2>Features that leave the application</h2>
+<p>Besides the in-app purchases and ads described above, the only feature that takes
+anything outside the app is <strong>Share</strong> (in the Daily Challenge summary): it
+opens Android's native share sheet with an image and a text showing the day's score (with
+the date and the day streak) and the link to the game — from there it is the player who
+decides whether and where to share it. The image is prepared in a file in the game's
+private area (<code>condivisione/sfida_del_giorno.png</code>), rewritten at every share,
+and passed only to the app the player chooses. If the native sheet is not available, the
+text is copied to the phone's <strong>clipboard</strong>. In none of these cases does the
+game send anything to us.</p>
+<p>In the options, under <strong>About</strong>, it is possible to open this policy in
+the browser and to write an email to the developer: they are opened by the phone's
+browser and mail program, not by the game. The email is sent only if the player sends
+it, and contains what they write to us (with the game version already in the subject);
+we receive it like any other message, with the address it was sent from, and use it only
+to reply.</p>
+
+<h2>Children</h2>
+<p>The game is not specifically aimed at children and does not collect personal data from
+anyone, of any age; the ads shown are not intended for a child audience.</p>
+
+<h2>Changes</h2>
+<p>On 19 December 2026 the game was translated into <strong>English and Spanish</strong>: the chosen language (on first launch the phone's language, read on the device) is saved in <code>progress.cfg</code> with the other settings. No additional data leaves the phone, and the policy is also available in <a href="en.html">English</a> and in <a href="es.html">Spanish</a>.</p>
+
+<p>On 25 October 2026 the <strong>backup copies</strong> of the game files were added
+(same data, so as not to lose progress if the device switches off while saving) together
+with the links under <strong>About</strong> (this policy and the email to the developer).
+No additional data leaves the phone.</p>
+<p>On 24 October 2026 it was updated to describe the Daily Challenge
+<strong>reminders</strong>, introduced in that version: two more permissions
+(<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>), and — only with
+reminders on — the usage times and the scheduled reminders kept on the device. No
+additional data leaves the phone.</p>
+<p>This policy was updated on 20 September 2026 to describe in-app purchases and rewarded
+video ads, both introduced in that version. It was reviewed on 21 September 2026 to
+clarify <strong>who</strong> processes what: the developer collects nothing, the two
+Google libraries process only what is described in the paragraphs above. On the same
+21 September 2026 the fifth file saved on the device was added, <code>stile.cfg</code>,
+which comes with the cosmetics wardrobe: like the others it contains game data and no
+personal data. Should a future version introduce other features that involve processing
+of data — for example an online leaderboard — the policy will be updated
+<strong>before</strong> the release of that version, and the change will be described
+here with its date.</p>
+
+<h2>Rights of the data subject</h2>
+<p>The game does not collect personal data, so there is nothing there for which to
+request access, rectification or erasure: to delete all game data (gems included) it is
+enough to uninstall the application. If you have written us an email, you can ask at any
+time to see it, correct it or delete it by writing to the same address. For any question:
+<a href="mailto:airone23games@gmail.com">airone23games@gmail.com</a>.</p>
+
+<footer>Airone Games — Bubblish · <a href="termini.html" hreflang="it">Terms of Service (in Italian)</a></footer>
+
+</main>
+</body>
+</html>

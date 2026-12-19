@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad — Bubblish</title>
+<!--
+  Página autosuficiente: ninguna hoja de estilo externa, ninguna fuente remota,
+  ningún script. Funciona tal cual en GitHub Pages sin tema Jekyll y, cosa no
+  menor para una política de privacidad, no hace ninguna solicitud a terceros
+  mientras se lee.
+  Traducción al español de docs/sito-privacy/index.html. La fuente de verdad de
+  esta versión es docs/privacy_es.md: si cambia una, hay que cambiar la otra.
+-->
+<style>
+  :root {
+    --sfondo: #ffffff; --testo: #1c2430; --tenue: #5b6675;
+    --bordo: #dfe4ea; --accento: #0f6fb5; --pannello: #f4f7fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --sfondo: #12171f; --testo: #e6ebf2; --tenue: #9aa6b5;
+      --bordo: #2a3340; --accento: #6cb8ee; --pannello: #1a212b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2.2rem 1.2rem 4rem;
+    background: var(--sfondo); color: var(--testo);
+    font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  h1 { font-size: 1.85rem; line-height: 1.2; margin: 0 0 .3rem; }
+  h2 { font-size: 1.25rem; margin: 2.4rem 0 .6rem; }
+  .meta { color: var(--tenue); font-size: .92rem; margin: 0 0 2rem; }
+  .meta a { color: var(--accento); }
+  .sunto {
+    background: var(--pannello); border: 1px solid var(--bordo);
+    border-left: 4px solid var(--accento);
+    border-radius: 8px; padding: 1rem 1.2rem; margin: 1.6rem 0 2rem;
+  }
+  .sunto p:first-child { margin-top: 0; font-weight: 600; }
+  .sunto p:last-child { margin-bottom: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { text-align: left; padding: .55rem .7rem; border: 1px solid var(--bordo); vertical-align: top; }
+  th { background: var(--pannello); }
+  code { background: var(--pannello); padding: .1rem .35rem; border-radius: 4px; font-size: .9em; }
+  footer { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--bordo);
+           color: var(--tenue); font-size: .9rem; }
+  a { color: var(--accento); }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Política de privacidad</h1>
+<p class="meta">
+  Aplicación <strong>Bubblish</strong> (<code>com.airone.bubblish</code>) ·
+  Responsable: Airone Games (Davide Martinelli) ·
+  <a href="mailto:airone23games@gmail.com">airone23games@gmail.com</a><br>
+  Última actualización: 19 de diciembre de 2026 ·
+  <a href="termini.html" hreflang="it">Términos del servicio (en italiano)</a> ·
+  <a href="index.html" hreflang="it" lang="it">Italiano</a> ·
+  <a href="en.html" hreflang="en" lang="en">English</a>
+</p>
+
+<div class="sunto">
+  <p><strong>El desarrollador de Bubblish no recopila, no transmite ni comparte ningún dato personal a través del juego.</strong> (Un correo electrónico que el jugador decida escribirnos llega como cualquier otro mensaje: consulta «Funciones que salen de la aplicación».) Las dos bibliotecas de Google que usa el juego —Google Play Billing para las compras y Google Mobile Ads (AdMob) para los vídeos con recompensa— tratan los datos descritos más abajo según las normas de privacidad de Google, no del desarrollador.</p>
+  <p>El juego funciona en el dispositivo. Desde el 20 de septiembre de 2026 vende paquetes de gemas mediante las <strong>compras dentro de la aplicación de Google Play</strong> (Google Play Billing): el único tráfico de red que el juego genera para ello es el de la biblioteca de Google usada para una compra, y el juego nunca ve ningún dato de pago: de Google Play solo recibe la confirmación de la compra, que conserva en el dispositivo para no abonarla dos veces. Ninguna compra es obligatoria: los niveles, las estrellas y las regiones se superan jugando; las gemas solo compran ayudas opcionales y la ampliación de fin de ronda, y también se ganan sin gastar (logros, reto diario, cofres de región).</p>
+  <p>Desde esa misma actualización el juego también puede mostrar <strong>vídeos publicitarios con recompensa</strong>, mediante <strong>Google AdMob</strong>, solo si el jugador lo pide expresamente (nunca banners, nunca interrupciones): consulta «Anuncios» más abajo. Donde la ley lo exige, el consentimiento se pide antes de mostrar cualquier anuncio.</p>
+  <p>Desde el 24 de octubre de 2026 el juego también puede enviar <strong>recordatorios</strong> (notificaciones locales) para el reto diario, solo si el jugador los activa, y sin ningún servidor: los programa el propio teléfono. Consulta «Recordatorios» más abajo.</p>
+  <p>Aparte de estos dos casos, el juego no usa herramientas de análisis del comportamiento y no se comunica con ningún servidor del desarrollador, que no existe.</p>
+</div>
+
+<h2>Permisos de Android</h2>
+<p>El paquete declara <strong>once permisos</strong> (medidos en el paquete con <code>aapt2 dump permissions</code>):</p>
+<table>
+  <tr><th>Permiso</th><th>Quién lo solicita</th><th>Para qué sirve</th></tr>
+  <tr>
+    <td><code>VIBRATE</code></td>
+    <td>el juego</td>
+    <td>la breve respuesta táctil de algunos eventos del juego (palabra completada, penalización, nuevo récord); se desactiva con el interruptor del audio en las opciones</td>
+  </tr>
+  <tr>
+    <td><code>com.android.vending.BILLING</code></td>
+    <td>Google Play Billing</td>
+    <td>vender los paquetes de gemas de la tienda</td>
+  </tr>
+  <tr>
+    <td><code>INTERNET</code></td>
+    <td>Google Play Billing y Google Mobile Ads (AdMob)</td>
+    <td>comunicarse con los servidores de Google durante una compra o para cargar un vídeo publicitario</td>
+  </tr>
+  <tr>
+    <td><code>ACCESS_NETWORK_STATE</code></td>
+    <td>Google Play Billing y Google Mobile Ads (AdMob)</td>
+    <td>comprobar la conexión antes de una compra o de un vídeo publicitario</td>
+  </tr>
+  <tr>
+    <td><code>AD_ID</code> (<code>android.permission.AD_ID</code>)</td>
+    <td>Google Mobile Ads (AdMob)</td>
+    <td>leer el identificador de publicidad del dispositivo, que Google usa para elegir y medir los anuncios; consulta «Anuncios» más abajo</td>
+  </tr>
+  <tr>
+    <td><code>com.google.android.gms.permission.AD_ID</code></td>
+    <td>Google Mobile Ads (AdMob)</td>
+    <td>la misma función que la fila anterior: la biblioteca de Google lo declara dos veces por compatibilidad entre distintas versiones de Android</td>
+  </tr>
+  <tr>
+    <td><code>READ_BASIC_PHONE_STATE</code></td>
+    <td>Google Mobile Ads (AdMob)</td>
+    <td>uso interno del SDK de Google para el funcionamiento de los anuncios; no da al juego acceso al número de teléfono, al IMEI ni a las llamadas</td>
+  </tr>
+  <tr>
+    <td><code>WAKE_LOCK</code></td>
+    <td>Google Mobile Ads (AdMob) y los recordatorios</td>
+    <td>mantiene la pantalla activa mientras se carga un vídeo publicitario, para que no se interrumpa si el dispositivo entra en reposo; y permite que un recordatorio programado aparezca aunque el teléfono esté en espera</td>
+  </tr>
+  <tr>
+    <td><code>FOREGROUND_SERVICE</code></td>
+    <td>Google Mobile Ads (AdMob)</td>
+    <td>permite al SDK terminar de cargar un anuncio aunque la aplicación pase un instante a segundo plano</td>
+  </tr>
+  <tr>
+    <td><code>POST_NOTIFICATIONS</code></td>
+    <td>el juego (recordatorios)</td>
+    <td>mostrar los recordatorios del reto diario. Desde Android 13 el teléfono se lo pide al jugador, y el juego solo hace que se pida <strong>después</strong> de que el jugador haya elegido activar los recordatorios; si lo deniega, los recordatorios permanecen desactivados</td>
+  </tr>
+  <tr>
+    <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+    <td>el juego (recordatorios)</td>
+    <td>volver a programar los recordatorios ya previstos después de reiniciar el teléfono, que de lo contrario los borraría</td>
+  </tr>
+</table>
+<p>Ninguno de estos permisos da al juego acceso a contactos, ubicación, fotos, micrófono ni mensajes. El único dato identificativo que el paquete puede leer es el <strong>identificador de publicidad del dispositivo</strong>, usado por el SDK de Google para los anuncios en vídeo, nunca por un servidor del desarrollador, que no existe. El juego no tiene servidor propio y no hace ninguna solicitud de red propia: todo el tráfico es el de las dos bibliotecas de Google (Billing y Mobile Ads), y solo mientras hay una compra o un anuncio en curso.</p>
+
+<h2>Qué se guarda, y dónde</h2>
+<p>El juego escribe cinco archivos de guardado en su propia área privada del dispositivo (además de la imagen para compartir, consulta «Funciones que salen de la aplicación»):</p>
+<table>
+  <tr><th>Archivo</th><th>Contenido</th></tr>
+  <tr>
+    <td><code>progress.cfg</code></td>
+    <td>niveles desbloqueados, mejores puntuaciones, estrellas, objetivos de nivel, resultados
+        del reto diario, ajustes de audio, de idioma y de los recordatorios; <strong>solo con
+        los recordatorios activados</strong>, también la hora del día en que se usó el juego
+        en los últimos siete días y cuándo caen los recordatorios programados (sirven para no
+        enviarlos mientras normalmente se juega, y nunca más de uno al día)</td>
+  </tr>
+  <tr>
+    <td><code>achievements.cfg</code></td>
+    <td>progreso de los logros de carrera</td>
+  </tr>
+  <tr>
+    <td><code>statistiche.cfg</code></td>
+    <td>récords personales de carrera (palabra más larga, palabra con más puntos, puntos y
+        palabras en una ronda, cadena más larga)</td>
+  </tr>
+  <tr>
+    <td><code>aiuti.cfg</code></td>
+    <td>saldo de gemas, ayudas elegidas en la partida y el registro de compras
+        (identificador del pedido y token de compra recibidos de Google Play,
+        usados solo para no abonar dos veces la misma compra)</td>
+  </tr>
+  <tr>
+    <td><code>stile.cfg</code></td>
+    <td>los cosméticos que se poseen y los que se llevan puestos (estela, aspecto de las
+        burbujas, estallido, sonido, clima)</td>
+  </tr>
+</table>
+<p>Junto a cada uno el juego guarda una <strong>copia de seguridad</strong> del mismo
+contenido (<code>.bak</code>, el guardado anterior) y, solo durante el instante de una
+escritura, un archivo temporal (<code>.tmp</code>): sirven para no perder el progreso si el
+teléfono se apaga mientras el juego guarda. Si un archivo resultara ilegible, el juego
+vuelve a partir de la copia y conserva el dañado (<code>.rotto</code>) sin borrarlo.
+Son los mismos datos, no datos adicionales.</p>
+<p>Son <strong>datos de juego</strong>, no datos personales: no contienen nombre, dirección,
+ubicación, contactos, identificadores de publicidad ni ningún otro dato que permita
+identificar a una persona. El identificador del pedido y el token de compra están vinculados
+a la compra, no a quien la hizo, y no identifican a nadie. Permanecen en el área privada de
+la aplicación, donde ninguna otra aplicación puede leerlos, y se <strong>eliminan junto con
+la aplicación</strong> cuando se desinstala.</p>
+<p>El SDK de Google Mobile Ads mantiene su propia caché técnica para los anuncios (vídeos
+descargados, estado del consentimiento), separada de los archivos anteriores: el juego no
+accede a ella ni la lee. Del mismo modo, con los recordatorios activados, el componente que
+los programa conserva en las preferencias privadas de la aplicación los recordatorios
+pendientes (texto y hora), para poder volver a programarlos después de un reinicio.</p>
+
+<h2>Recordatorios</h2>
+<p>El juego puede recordar el <strong>reto diario</strong> con una notificación en el
+teléfono. Están <strong>desactivados hasta que el jugador los activa</strong>: el juego lo
+pregunta una sola vez, al final del primer reto diario completado, y el interruptor
+permanece en el panel de opciones («Recordatorios del reto»). Se desactivan desde ahí
+o desde los ajustes de Android.</p>
+<ul>
+  <li>Son <strong>notificaciones locales</strong>: las programa el propio teléfono. Ningún
+  servidor las envía, no interviene ningún servicio de notificaciones push y nada sale del
+  dispositivo para que funcionen;</li>
+  <li>Llegan <strong>solo a quien no vuelve</strong>: se reprograman cada vez que se abre o
+  se cierra el juego, y caen después de la hora en que normalmente se juega, entre las 10 y
+  las 22. Como máximo <strong>una al día</strong>, y a quien deja de jugar le llegan cuatro
+  en total, cada vez más espaciadas (tras 1, 3, 7 y 14 días), y luego nada más. La única
+  excepción es el día en que la racha del reto terminaría a medianoche sin haberse jugado:
+  un solo aviso, por la noche;</li>
+  <li>Cuentan hechos del juego: la racha de días del reto cuando de verdad está en peligro,
+  cuántas estrellas faltan para una región, cuántas gemas vale la próxima casilla del
+  calendario.</li>
+</ul>
+
+<h2>Compras dentro de la aplicación</h2>
+<p>La tienda vende paquetes de gemas (la moneda del juego) mediante las <strong>compras
+dentro de la aplicación de Google Play</strong>. Solo aparece en los dispositivos donde
+Google Play está disponible; donde no lo está, el botón de la tienda no aparece.</p>
+<ul>
+  <li><strong>Quién trata el pago</strong>: Google Play, según su propia política de
+  privacidad. La cuenta de Google y el método de pago quedan entre el jugador y Google: el
+  juego nunca los ve ni los solicita;</li>
+  <li><strong>Qué recibe el juego</strong>: solo la confirmación de la compra (identificador
+  del pedido y token de compra, consulta la tabla anterior), para abonar las gemas una sola
+  vez;</li>
+  <li><strong>Ninguna compra es obligatoria</strong>: el juego se termina, todas las regiones
+  se desbloquean y todas las estrellas se consiguen solo jugando. Las gemas compran ayudas
+  opcionales durante la partida y la ampliación "+10 s" al final de la ronda, y también se
+  ganan gratis cumpliendo logros, jugando el reto diario o alcanzando el 100% de las
+  estrellas de una región;</li>
+  <li>Los paquetes a la venta son <strong>consumibles</strong>: cada compra es independiente,
+  ninguna da derechos permanentes ni es una suscripción.</li>
+</ul>
+
+<h2>Anuncios</h2>
+<p>Desde el 20 de septiembre de 2026 el juego puede mostrar <strong>vídeos publicitarios
+con recompensa</strong>, mediante <strong>Google AdMob</strong> (SDK Google Mobile Ads). No
+hay banners ni anuncios a pantalla completa, y un vídeo nunca aparece por sí solo: empieza
+<strong>solo si el jugador lo pide</strong>, y únicamente en dos lugares:</p>
+<ul>
+  <li>al final del nivel, cerca de una estrella, el botón <strong>"+10 s &middot; mira un
+  vídeo"</strong> reanuda la ronda durante diez segundos después de ver el vídeo
+  (la alternativa sigue siendo pagar 30 gemas);</li>
+  <li>en el panel "Elige una ayuda", una fila <strong>"Mira un vídeo &middot;
+  +12"</strong> da 12 gemas, una vez al día.</li>
+</ul>
+<p>El juego sigue siendo totalmente jugable sin ver nunca un vídeo: siempre son una
+alternativa a algo que también se puede hacer o ganar jugando.</p>
+<p><strong>Identificador de publicidad.</strong> Para elegir y medir los anuncios, el SDK de
+Google Mobile Ads usa el <strong>identificador de publicidad del dispositivo</strong> (el
+AD_ID de Android, consulta la tabla de permisos). El juego no recibe este identificador ni
+lo guarda: queda entre el dispositivo y Google, que lo trata según sus propias normas de
+privacidad (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>)
+y la página dedicada a los anuncios de AdMob
+(<a href="https://support.google.com/admob/answer/6128543">support.google.com/admob/answer/6128543</a>).</p>
+<p><strong>Consentimiento.</strong> En el <strong>Espacio Económico Europeo y en el Reino
+Unido</strong>, en el primer inicio aparece el formulario de consentimiento de Google
+(<strong>UMP — User Messaging Platform</strong>), con tres opciones: aceptar, gestionar las
+opciones o denegar el consentimiento.
+<strong>Mientras no se haya elegido una opción, no se muestra ningún anuncio.</strong>
+Quien deniega el consentimiento puede seguir viendo los vídeos con recompensa, pero Google
+solo muestra anuncios no basados en intereses (anuncios limitados), o ninguno. En cualquier
+caso el juego sigue siendo totalmente jugable: cuando no hay un vídeo disponible, los botones
+de los vídeos simplemente no aparecen. La elección se puede revisar en cualquier momento
+desde el panel del engranaje en la pantalla de inicio, en la opción <strong>"Privacidad de
+anuncios"</strong> (visible solo donde se requiere el consentimiento).</p>
+<p><strong>Qué recibe el juego de un anuncio</strong>: solo la información de que el vídeo
+se ha visto hasta el final, que es lo necesario para desbloquear la recompensa. Ningún otro
+dato personal pasa del SDK de Google al juego, y el juego no tiene servidor propio al que
+enviar nada.</p>
+
+<h2>Copia de seguridad automática de Android</h2>
+<p>La aplicación deja activada la <strong>Copia de seguridad automática de Android</strong>.
+Si la copia de seguridad está activada en los ajustes del teléfono, los archivos enumerados
+arriba con sus copias (y los recordatorios pendientes) se copian en el espacio de Google
+Drive <strong>del jugador</strong>, para que al cambiar de teléfono o reinstalar el juego no
+se pierda el progreso (gemas incluidas).</p>
+<p>Esa copia de seguridad la gestionan íntegramente Google y el sistema operativo:
+<strong>el desarrollador no tiene acceso a ella</strong>, no recibe ninguna copia ni se le
+informa. Se puede desactivar desde los ajustes de Android (Sistema → Copia de seguridad) o
+desde los ajustes de la propia cuenta de Google.</p>
+
+<h2>Funciones que salen de la aplicación</h2>
+<p>Además de las compras dentro de la aplicación y de los anuncios descritos arriba, la única
+función que lleva algo fuera de la aplicación es <strong>Compartir</strong> (en el resumen
+del reto diario): abre la hoja para compartir nativa de Android con una imagen y un texto
+que indican la puntuación del día (con la fecha y la racha de días) y el enlace al juego; a
+partir de ahí es el jugador quien decide si lo comparte y dónde. La imagen se prepara en un
+archivo en el área privada del juego (<code>condivisione/sfida_del_giorno.png</code>), que se
+sobrescribe en cada uso, y se pasa solo a la aplicación que elige el jugador. Si la hoja
+nativa no está disponible, el texto se copia en el <strong>portapapeles</strong> del
+teléfono. En ninguno de estos casos el juego nos envía nada.</p>
+<p>En las opciones, en el apartado <strong>Información</strong>, se puede abrir esta política
+en el navegador y escribir un correo electrónico al desarrollador: los abren el navegador y
+la aplicación de correo del teléfono, no el juego. El correo solo se envía si el jugador lo
+envía, y contiene lo que nos escriba (con la versión del juego ya en el asunto); lo
+recibimos como cualquier otro mensaje, con la dirección desde la que se envía, y lo usamos
+solo para responder.</p>
+
+<h2>Menores</h2>
+<p>El juego no está dirigido específicamente a menores y no recopila datos personales de
+nadie, de ninguna edad; los anuncios mostrados no están pensados para un público
+infantil.</p>
+
+<h2>Cambios</h2>
+<p>El 19 de diciembre de 2026 el juego se tradujo al <strong>inglés y al español</strong>: el idioma elegido (en el primer inicio, el del teléfono, leído en el dispositivo) se guarda en <code>progress.cfg</code> junto con los demás ajustes. Ningún dato adicional sale del teléfono, y la política también está disponible en <a href="en.html">inglés</a> y en español.</p>
+
+<p>El 25 de octubre de 2026 se añadieron las <strong>copias de seguridad</strong> de los
+archivos del juego (los mismos datos, para no perder el progreso si el dispositivo se apaga
+durante el guardado) y los enlaces del apartado <strong>Información</strong> (esta política
+y el correo al desarrollador). Ningún dato adicional sale del teléfono.</p>
+<p>El 24 de octubre de 2026 se actualizó para describir los <strong>recordatorios</strong>
+del reto diario, introducidos en esa versión: dos permisos más
+(<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>) y, solo con los
+recordatorios activados, los horarios de uso y los recordatorios programados conservados en
+el dispositivo. Ningún dato adicional sale del teléfono.</p>
+<p>Esta política se actualizó el 20 de septiembre de 2026 para describir las compras dentro
+de la aplicación y los anuncios en vídeo con recompensa, ambos introducidos en esa versión.
+Se revisó el 21 de septiembre de 2026 para precisar <strong>quién</strong> trata qué: el
+desarrollador no recopila nada, y las dos bibliotecas de Google solo tratan lo descrito en
+los apartados anteriores. Ese mismo 21 de septiembre de 2026 se añadió el quinto archivo
+guardado en el dispositivo, <code>stile.cfg</code>, que llega con el vestuario de
+cosméticos: como los demás, contiene datos de juego y ningún dato personal.
+Si una versión futura introdujera otras funciones que impliquen un tratamiento de datos
+—por ejemplo, una clasificación en línea—, la política se actualizará
+<strong>antes</strong> del lanzamiento de esa versión, y el cambio se describirá aquí
+con su fecha.</p>
+
+<h2>Derechos del interesado</h2>
+<p>El juego no recopila datos personales, por lo que no hay nada de lo que solicitar acceso,
+rectificación o supresión: para eliminar todos los datos del juego (gemas incluidas) basta
+con desinstalar la aplicación. Si nos has escrito un correo, puedes pedir en cualquier
+momento verlo, corregirlo o suprimirlo escribiendo a la misma dirección.
+Para cualquier pregunta:
+<a href="mailto:airone23games@gmail.com">airone23games@gmail.com</a>.</p>
+
+<footer>Airone Games — Bubblish · <a href="termini.html" hreflang="it">Términos del servicio (en italiano)</a></footer>
+
+</main>
+</body>
+</html>
