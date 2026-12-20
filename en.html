@@ -58,14 +58,14 @@
   Application <strong>Bubblish</strong> (<code>com.airone.bubblish</code>) ·
   Data controller: Airone Games (Davide Martinelli) ·
   <a href="mailto:airone23games@gmail.com">airone23games@gmail.com</a><br>
-  Last updated: 19 December 2026 ·
+  Last updated: 20 December 2026 ·
   <a href="termini.html" hreflang="it">Terms of Service (in Italian)</a> ·
   <a href="index.html" hreflang="it" lang="it">Italiano</a> ·
   <a href="es.html" hreflang="es" lang="es">Español</a>
 </p>
 
 <div class="sunto">
-  <p><strong>The developer of Bubblish does not collect, transmit or share any personal data through the game.</strong> (An email that the player chooses to write to us arrives like any other message: see “Features that leave the application”.) The two Google libraries the game uses — Google Play Billing for purchases and Google Mobile Ads (AdMob) for rewarded videos — process the data described below under Google's privacy policies, not the developer's.</p>
+  <p><strong>The developer of Bubblish does not collect, transmit or share any personal data through the game.</strong> (An email that the player chooses to write to us arrives like any other message: see “Features that leave the application”.) The Google libraries the game uses — Google Play Billing for purchases, Google Mobile Ads (AdMob) for rewarded videos and Play In-App Updates to know whether a new version is out — process the data described below under Google's privacy policies, not the developer's.</p>
   <p>The game runs on the device. Since 20 September 2026 it sells gem packs through <strong>Google Play in-app purchases</strong> (Google Play Billing): the only network traffic the game generates for this is that of the Google library used for a purchase, and the game never sees any payment data — it receives from Google Play only the confirmation of the purchase, which it keeps on the device so as not to credit it twice. No purchase is required: levels, stars and regions are all cleared by playing; gems only buy optional boosters and the end-of-round extension, and they can also be earned without spending (goals, Daily Challenge, region chests).</p>
   <p>Since the same update the game can also show <strong>rewarded video ads</strong>, through <strong>Google AdMob</strong> — only when the player explicitly asks for it (never banners, never interruptions): see “Ads” below. Where the law requires it, consent is asked for before any ad is shown.</p>
   <p>Since 24 October 2026 the game can also send <strong>reminders</strong> (local notifications) for the Daily Challenge — only if the player turns them on, and without any server: the phone itself schedules them. See “Reminders” below.</p>
@@ -132,7 +132,7 @@
     <td>rescheduling reminders already planned after the phone restarts, which would otherwise erase them</td>
   </tr>
 </table>
-<p>None of these permissions gives the game access to contacts, location, photos, microphone or messages. The only identifying data the package can read is the <strong>device's advertising ID</strong>, used by Google's SDK for video ads — never by a server of the developer, which does not exist. The game has no server of its own and makes no network requests of its own: all traffic is that of the two Google libraries (Billing and Mobile Ads), and only while a purchase or an ad is in progress.</p>
+<p>None of these permissions gives the game access to contacts, location, photos, microphone or messages. The only identifying data the package can read is the <strong>device's advertising ID</strong>, used by Google's SDK for video ads — never by a server of the developer, which does not exist. The game has no server of its own and makes no network requests of its own: all traffic is that of Google's libraries: Billing and Mobile Ads while a purchase or an ad is in progress, and — since version 1.13 — Play In-App Updates, which at startup asks Google Play whether a newer version of the game exists.</p>
 
 <h2>What is saved, and where</h2>
 <p>The game writes five save files in its own private area on the device (plus the sharing image, see “Features that leave the application”):</p>
@@ -293,6 +293,8 @@ to reply.</p>
 anyone, of any age; the ads shown are not intended for a child audience.</p>
 
 <h2>Changes</h2>
+<p>On 20 December 2026 (version 1.13) the game started asking Google Play, at startup, whether a newer version exists, with the official <strong>Play In-App Updates</strong> library, to show a notice on the home screen. No new permissions, and no data collected by the developer.</p>
+
 <p>On 19 December 2026 the game was translated into <strong>English and Spanish</strong>: the chosen language (on first launch the phone's language, read on the device) is saved in <code>progress.cfg</code> with the other settings. No additional data leaves the phone, and the policy is also available in <a href="en.html">English</a> and in <a href="es.html">Spanish</a>.</p>
 
 <p>On 25 October 2026 the <strong>backup copies</strong> of the game files were added

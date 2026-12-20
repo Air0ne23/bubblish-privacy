@@ -57,14 +57,14 @@
   Applicazione <strong>Bubblish</strong> (<code>com.airone.bubblish</code>) ·
   Titolare: Airone Games (Davide Martinelli) ·
   <a href="mailto:airone23games@gmail.com">airone23games@gmail.com</a><br>
-  Ultimo aggiornamento: 19 dicembre 2026 ·
+  Ultimo aggiornamento: 20 dicembre 2026 ·
   <a href="termini.html">Termini di servizio</a> ·
   <a href="en.html" hreflang="en" lang="en">English</a> ·
   <a href="es.html" hreflang="es" lang="es">Español</a>
 </p>
 
 <div class="sunto">
-  <p><strong>Lo sviluppatore di Bubblish non raccoglie, non trasmette e non condivide alcun dato personale tramite il gioco.</strong> (Un'email che il giocatore sceglie di scriverci arriva come qualunque messaggio: vedi «Funzioni che escono dall'applicazione».) Le due librerie di Google che il gioco usa — Google Play Billing per gli acquisti e Google Mobile Ads (AdMob) per i video premianti — trattano i dati descritti più sotto secondo le norme sulla privacy di Google, non dello sviluppatore.</p>
+  <p><strong>Lo sviluppatore di Bubblish non raccoglie, non trasmette e non condivide alcun dato personale tramite il gioco.</strong> (Un'email che il giocatore sceglie di scriverci arriva come qualunque messaggio: vedi «Funzioni che escono dall'applicazione».) Le librerie di Google che il gioco usa — Google Play Billing per gli acquisti, Google Mobile Ads (AdMob) per i video premianti e Play In-App Updates per sapere se c'&egrave; una versione nuova — trattano i dati descritti più sotto secondo le norme sulla privacy di Google, non dello sviluppatore.</p>
   <p>Il gioco gira sul dispositivo. Dal 20 settembre 2026 vende pacchetti di gemme tramite gli <strong>acquisti in app di Google Play</strong> (Google Play Billing): l'unico traffico di rete che il gioco genera per questo &egrave; quello della libreria di Google usata per un acquisto, e il gioco non vede mai un dato di pagamento — riceve da Google Play solo la conferma dell'acquisto, che conserva sul dispositivo per non accreditarlo due volte. Nessun acquisto &egrave; obbligatorio: livelli, stelle e regioni si passano giocando; le gemme comprano solo aiuti opzionali e l'estensione di fine round, e si guadagnano anche senza spendere (obiettivi, sfida del giorno, forzieri di regione).</p>
   <p>Dallo stesso aggiornamento il gioco pu&ograve; anche mostrare <strong>video pubblicitari premianti</strong>, tramite <strong>Google AdMob</strong> — solo se il giocatore lo chiede espressamente (mai banner, mai interruzioni): vedi «Annunci» pi&ugrave; sotto. Dove la legge lo richiede, il consenso si chiede prima di mostrare qualunque annuncio.</p>
   <p>Dal 24 ottobre 2026 il gioco pu&ograve; anche mandare <strong>promemoria</strong> (notifiche locali) per la sfida del giorno — solo se il giocatore li accende, e senza nessun server: li programma il telefono stesso. Vedi «Promemoria» pi&ugrave; sotto.</p>
@@ -131,7 +131,7 @@
     <td>riprogrammare i promemoria gi&agrave; previsti dopo un riavvio del telefono, che altrimenti li cancellerebbe</td>
   </tr>
 </table>
-<p>Nessuno di questi permessi d&agrave; al gioco accesso a contatti, posizione, foto, microfono o messaggi. L'unico dato identificativo che il pacchetto pu&ograve; leggere &egrave; l'<strong>identificativo pubblicitario del dispositivo</strong>, usato dall'SDK di Google per gli annunci video — mai da un server dello sviluppatore, che non esiste. Il gioco non ha un proprio server e non fa nessuna richiesta di rete propria: tutto il traffico &egrave; quello delle due librerie di Google (Billing e Mobile Ads), e solo mentre un acquisto o un annuncio sono in corso.</p>
+<p>Nessuno di questi permessi d&agrave; al gioco accesso a contatti, posizione, foto, microfono o messaggi. L'unico dato identificativo che il pacchetto pu&ograve; leggere &egrave; l'<strong>identificativo pubblicitario del dispositivo</strong>, usato dall'SDK di Google per gli annunci video — mai da un server dello sviluppatore, che non esiste. Il gioco non ha un proprio server e non fa nessuna richiesta di rete propria: tutto il traffico &egrave; quello delle librerie di Google: Billing e Mobile Ads mentre un acquisto o un annuncio sono in corso, e — dalla versione 1.13 — Play In-App Updates, che all'avvio chiede a Google Play se c'&egrave; una versione pi&ugrave; nuova del gioco.</p>
 
 <h2>Cosa viene salvato, e dove</h2>
 <p>Il gioco scrive cinque file di salvataggio nella propria area privata sul dispositivo (pi&ugrave; l'immagine della condivisione, vedi «Funzioni che escono dall'applicazione»):</p>
@@ -296,6 +296,8 @@ nessuno, di qualunque età; gli annunci mostrati non sono pensati per un pubblic
 infantile.</p>
 
 <h2>Modifiche</h2>
+<p>Il 20 dicembre 2026 (versione 1.13) il gioco ha cominciato a chiedere a Google Play, all'avvio, se c'&egrave; una versione pi&ugrave; nuova, con la libreria ufficiale <strong>Play In-App Updates</strong>, per mostrare un avviso nella schermata iniziale. Nessun permesso in pi&ugrave;, e nessun dato raccolto dallo sviluppatore.</p>
+
 <p>Il 19 dicembre 2026 il gioco &egrave; stato tradotto in <strong>inglese e spagnolo</strong>: la lingua scelta (al primo avvio quella del telefono, letta sul dispositivo) si salva in <code>progress.cfg</code> con le altre impostazioni. Nessun dato in pi&ugrave; esce dal telefono, e l'informativa &egrave; disponibile anche in <a href="en.html">inglese</a> e in <a href="es.html">spagnolo</a>.</p>
 
 <p>Il 25 ottobre 2026 sono state aggiunte le <strong>copie di sicurezza</strong> dei file di
